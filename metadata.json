@@ -1,0 +1,6 @@
+{
+  "name": "Alifbo — Yangi O‘zbek Lotin Konverteri",
+  "description": "Eski lotin va kirill yozuvidagi matnlarni 2026-yilgi yangi o‘zbek lotin alifbosiga (Ö, Ğ, Ş, Ç) bir zumda o‘giruvchi bepul onlayn vosita.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
